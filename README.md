@@ -36,4 +36,4 @@ This project demonstrates:
 - Basic game logic
 
 ## Author
-Jessy
+Jessica Igboanusi
